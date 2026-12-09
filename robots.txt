@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://netrenove76-design.github.io/site-internette/sitemap.xml
